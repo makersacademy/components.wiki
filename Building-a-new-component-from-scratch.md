@@ -1,5 +1,3 @@
-# Building a new component
-
 Before setting out to build a new component, challenge the requirement. Building a component requires a lot of design thinking, wireframing, sketching, CSS: it's a non-trivial task. Most importantly, each new component risks watering down the visual and interactive branding guidelines that tie the company's design brand together.
 
 Building a new component is done in these steps:
