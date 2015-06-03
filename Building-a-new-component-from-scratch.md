@@ -15,15 +15,15 @@ Each of these steps will be covered now.
 
 ### 1. Get the content
 
-See [Planning a New Page]() in the `main-site` repo.
+See [Planning a New Page](https://github.com/makersacademy/main-site/blob/master/planning-pages.md) in the `main-site` repo.
 
 ### 2. Architect the content
 
-See [Planning a New Page]() in the `main-site` repo.
+See [Planning a New Page](https://github.com/makersacademy/main-site/blob/master/planning-pages.md) in the `main-site` repo.
 
 ### 3. Sketch the component using the content architecture
 
-See the [Developer Guide](/developer-guide.md)
+See the [Developer Guide](https://github.com/makersacademy/components/blob/master/developer-guide.md)
 
 Now create a ticket for the component, and add your sketch to the ticket as a comment.
 
